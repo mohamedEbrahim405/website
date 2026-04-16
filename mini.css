@@ -1,0 +1,43 @@
+*{box-sizing: border-box;list-style-type: none;
+padding: 0;
+margin: 0;}
+.parent{position: relative;padding: 1px;margin: 1px;width: 100%;height:100%;
+background-color:whitesmoke}
+.child{background-color: black;opacity: 70%;width: 100%;
+    z-index: 1;border-radius: 10px 10px;color: aliceblue;position: fixed;padding: 8px;}
+.parent .child ul{display: flex;flex-wrap: wrap;
+    justify-content: space-around;}
+.parent .child ul li a{text-decoration: none;} 
+.parent .child ul li a:hover{text-decoration:underline;color: aliceblue;}
+.parent .child ul span{color: cornflowerblue;}
+.card{position: relative;margin:50px;display:flex;align-items: center;left: -6%;}
+@media (max-width:760px){.card{
+    display: flex;flex-direction: column;
+}
+    
+}
+.parent .card span{color: aqua}
+.parent .card .sec{color:rgb(95, 132, 160);}
+.parent .card img{width: 200px;height: 300px;border-radius: 50%;
+    border: 2px solid black;box-shadow: 10px 10px 10px 10px black;}
+.parent .card .text{margin:10px;padding: 25px;}
+.parent .card hr{margin: 15px;}
+.parent .desc{display: flex;flex-wrap: wrap;text-align: center;justify-content: space-around;}
+.parent .desc p{margin: 10px;font-weight: bold;}
+.parent .desc .one,.two,.three{transition: all .5s .5s ease;background-color:floralwhite;opacity: 80%;border-radius: 15px 15px;}
+.parent .desc .one:hover{transform: scale(1.1);cursor: pointer;box-shadow: 10px 10px 10px 10px black;filter: blur(1px);}
+.parent .desc .two:hover{transform: scale(1.1);cursor: pointer;box-shadow: 10px 10px 10px 10px black;filter: blur(1px);}
+.parent .desc .three:hover{transform: scale(1.1);cursor: pointer;box-shadow: 10px 10px 10px 10px black;filter: blur(1px);}
+.parent .desc .one,.two,.three{margin: 10px;width: 250px;height: auto;border: 2px solid black;}
+.parent .desc .one i{font-size: 200px;color:blue;}
+.parent .desc .two i{font-size: 200px;color:blueviolet ;}
+.parent .desc .three i{font-size: 200px;color: gold;}
+.parent .desc h2{color: gray;};
+h1{font-size: 50px;color: red;}
+.parent .concat{background-color: white;opacity: 50%;padding: 5px;color: aliceblue;font-weight: bold;margin: 35px !important;}
+.parent .concat .me{display: flex;justify-content: space-around;flex-wrap: wrap;text-align: center;padding: 10px;}
+.parent .concat .me div{border: 2px solid rgb(0, 98, 255);border-radius: 10px 10px;background-color: black;opacity: 70%;padding: 20px;}
+.parent .concat .me .cv i{color:black;font-size: 25px;}
+.parent .concat .me .whats i{color: rgb(47, 255, 64);font-size: 25px;background-color: black;padding: 5px;}
+.parent .concat .me .git i{color:black;font-size: 25px;;}
+.parent .footr{text-align: center;background-color: black;color: white;font-weight: bold;padding: 10px;}
